@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SmartComplySDK",
-            url: "https://adhere-prod.s3.us-west-2.amazonaws.com/sdk-releases/ios/1.7.2/SmartComplySDK.xcframework.zip",
-            checksum: "02c9970b5a288fbec616d59c86168ff7d2cff07f868fe6dab492e9bd9012eea0"
+            url: "https://adhere-prod.s3.us-west-2.amazonaws.com/sdk-releases/ios/1.8.0/SmartComplySDK.xcframework.zip",
+            checksum: "b5e0b1e92d04bed365e0b1cc1fce1d53e69ff1fe5fb7cc319327a9ecbcb39b95"
         )
     ]
 )
